@@ -125,7 +125,7 @@ const Page = async (
         <div className="my-8 px-4">
           <AdUnit slot="YOUR_HOMEPAGE_AD_SLOT" format="horizontal" />
         </div>
-        
+
         <Footer />
       </div>
     </>

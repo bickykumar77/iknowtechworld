@@ -345,6 +345,26 @@ export default async function Home({
           aria-labelledby="home-hero-heading"
           className="flex flex-col items-center justify-center px-4 pb-6 pt-8 text-center sm:px-6 md:pb-20 md:pt-20"
         >
+          {/* RankInPublic Product of the Week badge */}
+          <div className="mb-6 flex w-full justify-center md:mb-8">
+            <a
+              href="https://rankinpublic.xyz/products/iknowtechworld.online"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Featured on RankInPublic — Product of the Week"
+              className="inline-block transition-opacity hover:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-500 focus-visible:ring-offset-2"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="https://rankinpublic.xyz/api/badges/badge1.png?site=iknowtechworld.online"
+                alt="Featured on RankInPublic"
+                title="Featured on RankInPublic"
+                width={250}
+                height={80}
+                className="h-auto w-[200px] sm:w-[250px]"
+              />
+            </a>
+          </div>
           <p className={`${EYEBROW} mb-3 text-neutral-700 md:mb-5 dark:text-neutral-300`}>
             Welcome to I Know Tech World
           </p>
